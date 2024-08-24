@@ -175,6 +175,8 @@ import unittest
 from dotenv import load_dotenv
 import os
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 base_URL = os.getenv("BASE_URL")
